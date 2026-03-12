@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Machinery</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS CSS for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper CSS for 3D Slider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ultra-Premium Floating Navbar -->
+    <div class="navbar-wrapper position-fixed w-100 z-3 mt-3 mt-lg-4 transition-all" id="navbarWrapper">
+        <nav class="navbar navbar-expand-xl navbar-light mx-auto floating-glass-navbar py-2 px-3 px-lg-4"
+            id="mainNavbar">
+            <a class="navbar-brand me-4" href="index.html" data-aos="fade-down" data-aos-duration="800">
+                <img src="./images/probuiltlogo.logo-removebg-preview.png" alt="RoadBuild Pro" class="nav-logo">
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <!-- Custom Hamburger Icon -->
+                <div class="hamburger-menu">
+                    <span></span><span></span><span></span>
+                </div>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto fw-medium position-relative nav-links-container">
+                    <li class="nav-item position-relative" data-aos="fade-down" data-aos-delay="100">
+                        <a class="nav-link nav-tab" href="index.html#home">Home</a>
+                    </li>
+
+                    <!-- ABOUT US Dropdown -->
+                    <li class="nav-item dropdown" data-aos="fade-down" data-aos-delay="200">
+                        <a class="nav-link dropdown-toggle nav-tab" href="#" id="aboutDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">About Us</a>
+                        <ul class="dropdown-menu shadow border-0" aria-labelledby="aboutDropdown">
+                            <li><a class="dropdown-item" href="company-profile.html">Company Profile</a></li>
+                            <li><a class="dropdown-item" href="founder-message.html">Founder Message</a></li>
+                            <li><a class="dropdown-item" href="our-history.html">Our History</a></li>
+                            <li><a class="dropdown-item" href="vision-mission.html">Our Vision &#038; Mission</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- CERTIFICATIONS Link -->
+                    <li class="nav-item position-relative" data-aos="fade-down" data-aos-delay="300">
+                        <a class="nav-link nav-tab" href="certifications.html">Certifications</a>
+                    </li>
+
+                    <!-- EQUIPMENT & MACHINERY Dropdown -->
+                    <li class="nav-item dropdown" data-aos="fade-down" data-aos-delay="400">
+                        <a class="nav-link dropdown-toggle nav-tab" href="#" id="equipmentDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Equipment &#038; Machinery</a>
+                        <ul class="dropdown-menu shadow border-0" aria-labelledby="equipmentDropdown">
+                            <li><a class="dropdown-item" href="list-of-machinery.html">List of Machinery</a></li>
+                            <li><a class="dropdown-item" href="earthmoving-machinery.html">Earthmoving Machinery and
+                                    Equipment's</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- OUR PROJECTS Dropdown -->
+                    <li class="nav-item dropdown" data-aos="fade-down" data-aos-delay="500">
+                        <a class="nav-link dropdown-toggle nav-tab" href="#" id="projectsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Our Projects</a>
+                        <ul class="dropdown-menu shadow border-0" aria-labelledby="projectsDropdown">
+                            <li><a class="dropdown-item" href="completed-projects.html">Completed Projects</a></li>
+                            <li><a class="dropdown-item" href="current-projects.html">Current Projects</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item position-relative" data-aos="fade-down" data-aos-delay="600"><a
+                            class="nav-link nav-tab" href="our-team.html">Our Team</a></li>
+
+                    <li class="nav-item position-relative" data-aos="fade-down" data-aos-delay="800"><a
+                            class="nav-link nav-tab" href="index.html#contact">Contact</a></li>
+                </ul>
+                <div
+                    class="nav-actions d-flex flex-column flex-xl-row align-items-xl-center gap-3 mt-4 mt-xl-0 ms-xl-2 pb-3 pb-xl-0">
+                    <div class="theme-switch-wrapper" data-aos="fade-down" data-aos-delay="550">
+                        <label class="theme-switch" for="darkModeSwitch">
+                            <input type="checkbox" id="darkModeSwitch" aria-label="Toggle Dark Mode" />
+                            <div class="slider round">
+                                <i class="bi bi-sun-fill sun-icon"></i>
+                                <i class="bi bi-moon-stars-fill moon-icon"></i>
+                            </div>
+                        </label>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Page Content -->
+    <!-- Custom Premium CSS for Machinery Cards -->
+            <!-- Header Section -->
+    <section class="py-6 bg-white text-center position-relative overflow-hidden extracted-inline-47">
+        <!-- decorative elements -->
+        <div class="position-absolute rounded-circle blur-3xl opacity-50 extracted-inline-48">
+        </div>
+        <div class="position-absolute rounded-circle blur-3xl opacity-50 extracted-inline-49">
+        </div>
+
+        <div class="container" data-aos="fade-up" data-aos-duration="800">
+            <span
+                class="text-brand-accent fw-bold text-uppercase letter-spacing-1 fs-6 mb-3 d-inline-block px-4 py-2 border border-brand-accent rounded-pill bg-light shadow-sm extracted-inline-50">
+                <i class="bi bi-star-fill me-2"></i>World-Class Fleet
+            </span>
+            <h1 class="display-3 fw-black text-brand-primary text-uppercase mb-4 mt-2 extracted-inline-51">
+                Equipment & Plants</h1>
+            <p class="lead text-muted mx-auto fw-light mb-5 extracted-inline-52">
+                Explore our massive lineup of heavy machinery. Probuilt Construction maintains cutting-edge equipment
+                engineered for maximum efficiency on extensive infrastructure frontiers.
+            </p>
+
+            <!-- Category Filters -->
+            <div class="d-flex justify-content-center flex-wrap gap-3 mt-4" id="machinery-filters">
+                <button class="btn filter-btn active" data-filter="all">All Equipment</button>
+                <button class="btn filter-btn" data-filter="earthmoving">Earthmovers</button>
+                <button class="btn filter-btn" data-filter="road">Road & Asphalt</button>
+                <button class="btn filter-btn" data-filter="processing">Processing Plants</button>
+                <button class="btn filter-btn" data-filter="transport">Transport</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Machinery Grid Section -->
+    <section class="py-5 bg-light position-relative" id="machinery-list">
+        <div class="container">
+                                    <div class="machinery-grid" id="machinery-grid-container">
+
+    <!-- 1. Dump Trucks (Transport) -->
+    <div class="enterprise-card machinery-item" data-category="transport">
+        <div class="ec-media">
+            <img src="./images/eq page/DUMP-TRUCKS.jpeg" alt="Dump Trucks">
+            <div class="ec-badge">45 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Transport Fleet</span>
+                <h3 class="ec-title">Dump Trucks</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Volvo / Nissan / Hino</span></div>
+                <div class="ec-spec"><span class="ec-label">Model</span><span class="ec-val">2005 - 2020</span></div>
+                <div class="ec-spec"><span class="ec-label">Cap.</span><span class="ec-val">18-35 Tons / 16-20 CBM</span></div>
+            </div>
+           
+        </div>
+    </div>
+
+    <!-- 2. Support Machines (Earthmovers) -->
+    <div class="enterprise-card machinery-item" data-category="earthmoving">
+        <div class="ec-media">
+            <img src="./images/eq page/Support-Machines.jpeg" alt="Support Machines">
+            <div class="ec-badge">25 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Heavy Support</span>
+                <h3 class="ec-title">Support Machines</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Excavators</span><span class="ec-val">Hitachi / Doosan</span></div>
+                <div class="ec-spec"><span class="ec-label">Loaders</span><span class="ec-val">CAT / Komatsu</span></div>
+                <div class="ec-spec"><span class="ec-label">Cranes</span><span class="ec-val">Tadano / Kato (25-50T)</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 3. Earth Movers (Earthmovers) -->
+    <div class="enterprise-card machinery-item" data-category="earthmoving">
+        <div class="ec-media">
+            <img src="./images/eq page/Earth-Movers.jpeg" alt="Earth Movers">
+            <div class="ec-badge">12 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Earthmovers</span>
+                <h3 class="ec-title">Earth Movers</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Dozers</span><span class="ec-val">D8R / D155 / D355</span></div>
+                <div class="ec-spec"><span class="ec-label">Graders</span><span class="ec-val">14G / 140H / GD623</span></div>
+            </div>
+           
+        </div>
+    </div>
+
+    <!-- 4. Processing Machines (Processing Plants) -->
+    <div class="enterprise-card machinery-item" data-category="processing">
+        <div class="ec-media">
+            <img src="./images/eq page/Processing-Machines.jpeg" alt="Processing Plants">
+            <div class="ec-badge">08 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Processing</span>
+                <h3 class="ec-title">Processing Plants</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Asphalt P.</span><span class="ec-val">Marini / Parker</span></div>
+                <div class="ec-spec"><span class="ec-label">Batching</span><span class="ec-val">Schwing Stetter</span></div>
+                <div class="ec-spec"><span class="ec-label">Crushers</span><span class="ec-val">Zenith / Parker / Metso</span></div>
+            </div>
+          
+        </div>
+    </div>
+
+    <!-- 5. Asphalt Finisher (Road) -->
+    <div class="enterprise-card machinery-item" data-category="road">
+        <div class="ec-media">
+            <img src="./images/eq page/ASPHALT-FINISHER.jpeg" alt="Asphalt Finisher">
+            <div class="ec-badge">06 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Road & Asphalt</span>
+                <h3 class="ec-title">Asphalt Finisher</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Vogele / Demag / Dynapac</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 6. Tyre Roller (Road) -->
+    <div class="enterprise-card machinery-item" data-category="road">
+        <div class="ec-media">
+            <img src="./images/eq page/TYRE-ROLLAR.jpeg" alt="Tyre Roller PTR">
+            <div class="ec-badge">14 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Road & Asphalt</span>
+                <h3 class="ec-title">Tyre Roller (PTR)</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">BOMAG / HAMM</span></div>
+                <div class="ec-spec"><span class="ec-label">Model</span><span class="ec-val">2005 - 2018</span></div>
+            </div>
+           
+        </div>
+    </div>
+
+    <!-- 7. Tractor (Transport/Support) -->
+    <div class="enterprise-card machinery-item" data-category="transport">
+        <div class="ec-media">
+            <img src="./images/eq page/TRACTOR.jpeg" alt="Tractors">
+            <div class="ec-badge">30 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Transport / Support</span>
+                <h3 class="ec-title">Tractors</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Millat / Fiat / New Holland</span></div>
+                <div class="ec-spec"><span class="ec-label">Model</span><span class="ec-val">2010 - 2022</span></div>
+            </div>
+           
+        </div>
+    </div>
+
+    <!-- 8. Motor Grader (Earthmoving) -->
+    <div class="enterprise-card machinery-item" data-category="earthmoving">
+        <div class="ec-media">
+            <img src="./images/eq page/MOTER-GRADER.jpeg" alt="Motor Grader">
+            <div class="ec-badge">10 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Earthmovers</span>
+                <h3 class="ec-title">Motor Grader</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Caterpillar / Komatsu</span></div>
+                <div class="ec-spec"><span class="ec-label">Model</span><span class="ec-val">140H / GD623</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 9. Tandem Roller (Road) -->
+    <div class="enterprise-card machinery-item" data-category="road">
+        <div class="ec-media">
+            <img src="./images/eq page/TANDOM-ROLLER.jpeg" alt="Tandem Roller">
+            <div class="ec-badge">15 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Road & Asphalt</span>
+                <h3 class="ec-title">Tandem Roller</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">HAMM / BOMAG / DYNAPAC</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 10. Transit Mixer (Transport) -->
+    <div class="enterprise-card machinery-item" data-category="transport">
+        <div class="ec-media">
+            <img src="./images/eq page/TRANSITS-MIXER.jpeg" alt="Transit Mixer">
+            <div class="ec-badge">18 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Transport Fleet</span>
+                <h3 class="ec-title">Transit Mixer</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Hino / Nissan / Isuzu</span></div>
+                <div class="ec-spec"><span class="ec-label">Capacity</span><span class="ec-val">6-10 CBM</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 11. Asphalt Milling Machine (Road) -->
+    <div class="enterprise-card machinery-item" data-category="road">
+        <div class="ec-media">
+            <img src="./images/eq page/ASPHALT-MILLING.jpeg" alt="Asphalt Milling Machine">
+            <div class="ec-badge">04 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Road & Asphalt</span>
+                <h3 class="ec-title">Asphalt Milling Machine</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Make</span><span class="ec-val">Wirtgen / BOMAG</span></div>
+                <div class="ec-spec"><span class="ec-label">Model</span><span class="ec-val">W100 / W150 / W200</span></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 12. Vibratory Rollers (Road) -->
+    <div class="enterprise-card machinery-item" data-category="road">
+        <div class="ec-media">
+            <img src="./images/eq page/VIBRATORY-ROLLERS.jpeg" alt="Vibratory Rollers">
+            <div class="ec-badge">20 Units</div>
+        </div>
+        <div class="ec-content">
+            <div class="ec-header">
+                <span class="ec-category">Road & Asphalt</span>
+                <h3 class="ec-title">Vibratory Rollers</h3>
+            </div>
+            <div class="ec-specs">
+                <div class="ec-spec"><span class="ec-label">Pad Foot</span><span class="ec-val">HAMM / BOMAG (08)</span></div>
+                <div class="ec-spec"><span class="ec-label">Smooth</span><span class="ec-val">HAMM / BOMAG (12)</span></div>
+            </div>
+            
+        </div>
+        </div>
+    </div>
+
+ 
+        </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- UI Interaction Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const machineryItems = document.querySelectorAll('.machinery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // Update active state
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filterValue = this.getAttribute('data-filter');
+
+                    // Filter items
+                    machineryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'flex';
+                            // Retrigger animation
+                            item.style.animation = 'none';
+                            item.offsetHeight; // trigger reflow
+                            item.style.animation = 'fadeIn 0.6s ease-out forwards';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <!-- Modern Machinery Grid Section -->
+
+        <!-- Premium Modern Footer -->
+<footer class="footer bg-dark-charcoal text-white pt-6 pb-3 position-relative">
+    <!-- Abstract glowing orbs for background texture -->
+    <div class="position-absolute top-0 end-0 translate-middle-y rounded-circle opacity-25 extracted-inline-1">
+    </div>
+    <div class="position-absolute bottom-0 start-0 translate-middle-x rounded-circle opacity-25 extracted-inline-2">
+    </div>
+
+    <div class="container position-relative z-1 pt-4">
+        <div class="row g-5 mb-5">
+            <!-- Branding & About -->
+            <div class="col-lg-3 col-md-6 pe-lg-4">
+                <a class="navbar-brand text-uppercase fw-bold fs-2 logo-text mb-4 d-inline-block" href="index.html">
+                    <span class="text-white">Pro</span><span class="text-brand-accent">built</span>
+                </a>
+                <p class="text-white-50 mb-4 lh-lg extracted-inline-3">
+                    Leading the nation's infrastructure development. Specializing in Motorways, Highways, bridges, and
+                    comprehensive structural solutions characterized by excellence and unwavering integrity.
+                </p>
+                <div class="social-links-modern d-flex gap-3 mt-4">
+                    <a href="#" class="social-btn d-flex align-items-center justify-content-center text-white"
+                        aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="social-btn d-flex align-items-center justify-content-center text-white"
+                        aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="social-btn d-flex align-items-center justify-content-center text-white"
+                        aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="social-btn d-flex align-items-center justify-content-center text-white"
+                        aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="text-white fw-bold mb-4 position-relative footer-heading-modern pb-2">Quick Links</h5>
+                <ul class="list-unstyled footer-links-modern m-0 p-0">
+                    <li class="mb-3"><a href="company-profile.html"
+                            class="text-white-50 text-decoration-none transition-all">About Us</a></li>
+                    <li class="mb-3"><a href="completed-projects.html"
+                            class="text-white-50 text-decoration-none transition-all">Our Projects</a></li>
+                    <li class="mb-3"><a href="our-team.html"
+                            class="text-white-50 text-decoration-none transition-all">Our Team</a></li>
+                    <li class="mb-3"><a href="careers.html"
+                            class="text-white-50 text-decoration-none transition-all">Careers</a></li>
+                    <li class="mb-3"><a href="index.html#contact"
+                            class="text-white-50 text-decoration-none transition-all">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-white fw-bold mb-4 position-relative footer-heading-modern pb-2">Get in Touch</h5>
+                <div class="contact-info-list">
+                    <div class="d-flex mb-4 align-items-start group">
+                        <div
+                            class="icon-box-small bg-white bg-opacity-10 rounded d-flex justify-content-center align-items-center flex-shrink-0 me-3 mt-1 transition-all">
+                            <i class="bi bi-geo-alt-fill text-brand-accent"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-1 text-white fs-6">Head Office</h6>
+                            <p class="text-white-50 small mb-0 lh-base">Bacha Khan House, P.O. Sakhakot, Malakand, KPK
+                            </p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-4 align-items-start group">
+                        <div
+                            class="icon-box-small bg-white bg-opacity-10 rounded d-flex justify-content-center align-items-center flex-shrink-0 me-3 mt-1 transition-all">
+                            <i class="bi bi-geo-alt-fill text-brand-accent"></i>
+                        </div>
+                        <div>
+                            <h6 class="fw-bold mb-1 text-white fs-6">Peshawar Office</h6>
+                            <p class="text-white-50 small mb-0 lh-base">House No. F-10/2, University Town, Peshawar</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center group">
+                        <div
+                            class="icon-box-small bg-white bg-opacity-10 rounded d-flex justify-content-center align-items-center flex-shrink-0 me-3 transition-all">
+                            <i class="bi bi-telephone-fill text-brand-accent"></i>
+                        </div>
+                        <div>
+                            <a href="tel:+92915704477"
+                                class="text-white text-decoration-none fw-bold hover-text-accent transition-all">+92-91-570-4477</a>
+                            <div class="w-100"></div>
+                            <a href="mailto:info@probuilt.pk"
+                                class="text-brand-accent text-decoration-none small transition-all">info@probuilt.pk</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- office location -->
+      <div
+            class="col-lg-3 col-md-6 mb-4"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <h5
+              class="fw-bold mb-3 text-uppercase text-primary-color"
+              style="font-size: 1.1rem"
+            >
+              Office Location
+            </h5>
+            <div
+              class="rounded overflow-hidden border border-secondary shadow-sm"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3307.7214197945536!2d71.49887751521406!3d33.99960248062024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b204642cb1%3A0xc3f6a297fc1dc015!2sUniversity%20Town%2C%20Peshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1650000000000!5m2!1sen!2s"
+                width="100%"
+                height="180"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+        <!-- Bottom Legal Bar -->
+        <div class="border-top border-secondary border-opacity-25 pt-4 pb-2">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0 text-white-50 small">&copy; 2026 <strong class="text-white">Probuilt Construction
+                            Pvt. Ltd.</strong> All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline mb-0 small">
+                        <li class="list-inline-item"><a href="#"
+                                class="text-white-50 text-decoration-none hover-text-white transition-all">Privacy
+                                Policy</a></li>
+                        <li class="list-inline-item mx-2 text-white-50 opacity-50">|</li>
+                        <li class="list-inline-item"><a href="#"
+                                class="text-white-50 text-decoration-none hover-text-white transition-all">Terms of
+                                Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>
